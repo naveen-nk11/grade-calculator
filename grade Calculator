@@ -38,5 +38,7 @@ public class GradeCalculator {
         System.out.println("Grade        : " + grade);
 
         sc.close();
-    }
+        
+
+}
 }
